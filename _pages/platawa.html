@@ -1,0 +1,54 @@
+---
+layout: none
+title: Profile
+nav: true
+nav_order: 1
+permalink: /platawa/
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pari Latawa · @platawa</title>
+    <link rel="stylesheet" href="{{ '/assets/css/platawa.css' | relative_url }}">
+  </head>
+  <body>
+    {% assign github = 'https://github.com/' | append: site.data.socials.github_username %}
+    <header>
+      <nav>
+        <a class="brand" href="{{ '/' | relative_url }}"><span>PL</span> platawa</a>
+        <a href="#overview">Overview</a>
+        <a href="{{ '/' | relative_url }}#publications">Publications</a>
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
+      </nav>
+    </header>
+    <main id="overview">
+      <aside>
+        <img src="{{ '/assets/img/pari_headshot.jpg' | relative_url }}" alt="Pari Latawa">
+        <h2>Pari Latawa</h2>
+        <div class="handle">@platawa</div>
+        <a class="button" href="{{ github }}">View on GitHub ↗</a>
+        <p>Computational Biology, ML, and Therapeutic Discovery</p>
+        <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
+      </aside>
+      <div>
+        <article>
+          <code>platawa / README.md</code>
+          <h1>Hi, I’m Pari Latawa</h1>
+          <p>Hi! I recently graduated with my M.Eng. and B.S. in CS &amp; Molecular Biology from
+            <a href="https://www.mit.edu/">MIT</a>, with a minor in Economics.</p>
+          <p>My research is in computational biology, specifically using artificial intelligence to advance therapeutic and scientific discovery.
+            I aim to build AI technology to understand diseases and biological mechanisms, and leverage these insights to design new therapies and treatments.</p>
+          <p>I completed my Master’s with <a href="https://zlab.bio">Dr. Feng Zhang</a> at the Broad Institute, where I used mechanistic interpretability to investigate DNA LLMs for non-coding genome discovery.
+            I have also previously researched with Dr. Giovanni Traverso and Dr. Robert Langer at the Koch Institute on unifying representations in foundation models, quality-aware tokenization, and property-constrained molecular design.</p>
+          <p>Previously, I have interned in the AI Division @ Eli Lilly &amp; Company, the Genetics Department @ MD Anderson Cancer Center, and Dianox (AI-powered biotech startup in Denmark).</p>
+          <a href="{{ '/' | relative_url }}">Website</a> ·
+          <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a> ·
+          <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a> ·
+          <a href="https://x.com/{{ site.data.socials.x_username }}">X</a>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>
